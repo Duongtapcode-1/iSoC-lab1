@@ -1,0 +1,16 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.1 (win64) Build 6140274 Thu May 22 00:12:29 MDT 2025
+| Date         : Wed Nov 26 14:17:47 2025
+| Host         : DESKTOP-R2JD70F running 64-bit major release  (build 9200)
+| Command      : report_bus_skew -warn_on_violation -file rgb_toggle_bus_skew_routed.rpt -pb rgb_toggle_bus_skew_routed.pb -rpx rgb_toggle_bus_skew_routed.rpx
+| Design       : rgb_toggle
+| Device       : 7z020-clg400
+| Speed File   : -1  PRODUCTION 1.12 2019-11-22
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Bus Skew Report
+
+No bus skew constraints
+

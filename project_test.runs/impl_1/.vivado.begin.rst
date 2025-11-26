@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="Duong Nguyen" Host="DESKTOP-R2JD70F" Pid="23192" HostCore="28" HostMemory="016873545728">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="Duong Nguyen" Host="DESKTOP-R2JD70F" Pid="37444" HostCore="28" HostMemory="016873545728">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="Duong Nguyen" Host="DESKTOP-R2JD70F" Pid="24832" HostCore="28" HostMemory="016873545728">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="Duong Nguyen" Host="DESKTOP-R2JD70F" Pid="22584" HostCore="28" HostMemory="016873545728">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="Duong Nguyen" Host="DESKTOP-R2JD70F" Pid="13216" HostCore="28" HostMemory="016873545728">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="Duong Nguyen" Host="DESKTOP-R2JD70F" Pid="35768" HostCore="28" HostMemory="016873545728">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="Duong Nguyen" Host="DESKTOP-R2JD70F" Pid="2436" HostCore="28" HostMemory="016873545728">
+    </Process>
+</ProcessHandle>
